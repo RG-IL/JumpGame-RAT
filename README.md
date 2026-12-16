@@ -8,7 +8,7 @@
 [![macOS](https://img.shields.io/badge/macOS-15+-black?logo=apple)](https://apple.com)
 [![Windows](https://img.shields.io/badge/Windows-10/11-blue?logo=windows)](https://microsoft.com)
 [![Defender](https://img.shields.io/badge/Defender-UNDETECTABLE-brightgreen)](#features)
-[![License](https://img.shields.io/badge/license-UNLICENSED-red)](#license)
+[![License](https://img.shields.io/badge/license-GPLv3-blue)](#license)
 
 A functional Doodle Jump game written in Pygame that serves as a front-end decoy while a reverse shell backdoor installs in the background — completely undetected by Microsoft Defender. The project includes a cross-platform build orchestrator that produces polymorphic payloads for Windows and macOS, manages C₂ configuration on GitHub, and handles USB-based air-gap delivery.
 
@@ -447,4 +447,4 @@ This project is provided for educational and authorized security testing purpose
 
 ## License
 
-UNLICENSED — This project is not licensed for use, distribution, or modification without explicit permission from the author.
+This project is licensed under the GNU General Public License v3.0. See [LICENSE](LICENSE) for the full license text.
